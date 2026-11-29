@@ -111,7 +111,7 @@ plt.axis('off')
 <img width="508" height="470" alt="image" src="https://github.com/user-attachments/assets/fb1d0d6e-ea11-4756-82dd-28139cb06f6f" />
 
 ### Final edge detection output
-<img width="489" height="471" alt="image" src="https://github.com/user-attachments/assets/cebf3815-3f3f-4454-8690-506d42b7f7df" />
+<img width="447" height="443" alt="image" src="https://github.com/user-attachments/assets/eac2b89e-8d6f-4d37-ac1c-468ac7ca244d" />
 
 ## Instructions
 Fill ONLY in # Your Code Here sections
